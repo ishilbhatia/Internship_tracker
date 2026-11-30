@@ -34,13 +34,6 @@
     "opening_date": "07 Nov 26",
     "link": "https://app.the-trackr.com/company/hsbc"
   },
-  "Deutsche Bank | Spring into Technology, Data & Innovation 2027": {
-    "type": "Spring Week",
-    "company": "Deutsche Bank",
-    "programme": "Spring into Technology, Data & Innovation 2027",
-    "opening_date": "02 Nov 26",
-    "link": "https://app.the-trackr.com/company/deutsche-bank"
-  },
   "Maven Securities | Women in Technology Spring Week 2027": {
     "type": "Spring Week",
     "company": "Maven Securities",
@@ -96,6 +89,13 @@
     "programme": "Intelligence Launch Intern - Summer 2027",
     "opening_date": "12 Nov 26",
     "link": "https://app.the-trackr.com/company/crowdstrike"
+  },
+  "Deutsche Bank | Spring into Technology, Data & Innovation 2027": {
+    "type": "Spring Week",
+    "company": "Deutsche Bank",
+    "programme": "Spring into Technology, Data & Innovation 2027",
+    "opening_date": "02 Nov 26",
+    "link": "https://app.the-trackr.com/company/deutsche-bank"
   },
   "EY | Discover EY (Technology) - 2027": {
     "type": "Spring Week",

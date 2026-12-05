@@ -48,13 +48,6 @@
     "opening_date": "26 Nov 26",
     "link": "https://app.the-trackr.com/company/verisk"
   },
-  "Runna | 2027 Summer Intern\n3": {
-    "type": "Summer Internship",
-    "company": "Runna",
-    "programme": "2027 Summer Intern\n3",
-    "opening_date": "24 Nov 26",
-    "link": "https://app.the-trackr.com/company/runna"
-  },
   "Financial Conduct Authority | 2027 Data, Digital & Technology Summer Internship": {
     "type": "Summer Internship",
     "company": "Financial Conduct Authority",
@@ -418,6 +411,13 @@
     "programme": "Internship Programme 2027",
     "opening_date": "29 May 26",
     "link": "https://app.the-trackr.com/company/revolut"
+  },
+  "Runna | 2027 Summer Intern\n3": {
+    "type": "Summer Internship",
+    "company": "Runna",
+    "programme": "2027 Summer Intern\n3",
+    "opening_date": "24 Nov 26",
+    "link": "https://app.the-trackr.com/company/runna"
   },
   "Salesforce | Engineering Intern": {
     "type": "Summer Internship",

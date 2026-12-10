@@ -48,13 +48,6 @@
     "opening_date": "26 Nov 26",
     "link": "https://app.the-trackr.com/company/pinterest"
   },
-  "Verisk | 2027 Summer Internship Program - Integration Analyst Intern": {
-    "type": "Summer Internship",
-    "company": "Verisk",
-    "programme": "2027 Summer Internship Program - Integration Analyst Intern",
-    "opening_date": "26 Nov 26",
-    "link": "https://app.the-trackr.com/company/verisk"
-  },
   "Financial Conduct Authority | 2027 Data, Digital & Technology Summer Internship": {
     "type": "Summer Internship",
     "company": "Financial Conduct Authority",
@@ -104,13 +97,6 @@
     "opening_date": "13 Nov 26",
     "link": "https://app.the-trackr.com/company/bgc-group"
   },
-  "Visa | Summer Intern\n2": {
-    "type": "Summer Internship",
-    "company": "Visa",
-    "programme": "Summer Intern\n2",
-    "opening_date": "12 Nov 26",
-    "link": "https://app.the-trackr.com/company/visa"
-  },
   "M&G | Technology Internship": {
     "type": "Summer Internship",
     "company": "M&G",
@@ -131,20 +117,6 @@
     "programme": "Intern - Summer 2027\n2",
     "opening_date": "10 Nov 26",
     "link": "https://app.the-trackr.com/company/addepar"
-  },
-  "Nutanix | Software Engineering Intern (Summer 2027)": {
-    "type": "Summer Internship",
-    "company": "Nutanix",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "opening_date": "04 Nov 26",
-    "link": "https://app.the-trackr.com/company/nutanix"
-  },
-  "Roku | Summer 2027 - AI Engineering Internship Program\n2": {
-    "type": "Summer Internship",
-    "company": "Roku",
-    "programme": "Summer 2027 - AI Engineering Internship Program\n2",
-    "opening_date": "04 Nov 26",
-    "link": "https://app.the-trackr.com/company/roku"
   },
   "Wells Fargo | Technology Internship Program": {
     "type": "Summer Internship",
@@ -174,13 +146,6 @@
     "opening_date": "26 Oct 26",
     "link": "https://app.the-trackr.com/company/amazon"
   },
-  "SAS | Software Developer - 2027 Summer Internship": {
-    "type": "Summer Internship",
-    "company": "SAS",
-    "programme": "Software Developer - 2027 Summer Internship",
-    "opening_date": "24 Oct 26",
-    "link": "https://app.the-trackr.com/company/sas"
-  },
   "CommonAI CIC | Software Engineer (Summer 2027 Internship)": {
     "type": "Summer Internship",
     "company": "CommonAI CIC",
@@ -201,13 +166,6 @@
     "programme": "Summer Placement Software Engineer",
     "opening_date": "18 Oct 26",
     "link": "https://app.the-trackr.com/company/leonardo"
-  },
-  "Expedia | Software Development Engineering Intern 2027": {
-    "type": "Summer Internship",
-    "company": "Expedia",
-    "programme": "Software Development Engineering Intern 2027",
-    "opening_date": "15 Oct 26",
-    "link": "https://app.the-trackr.com/company/expedia"
   },
   "Capula Investment Management | 2027 Technology Internship": {
     "type": "Summer Internship",
@@ -307,26 +265,12 @@
     "opening_date": "15 Sep 26",
     "link": "https://app.the-trackr.com/company/graham-capital-management"
   },
-  "Scale AI | Software Engineering Intern (Summer 2027)": {
-    "type": "Summer Internship",
-    "company": "Scale AI",
-    "programme": "Software Engineering Intern (Summer 2027)",
-    "opening_date": "15 Sep 26",
-    "link": "https://app.the-trackr.com/company/scale-ai"
-  },
   "MBDA | Software Engineering - Summer Placement 2027": {
     "type": "Summer Internship",
     "company": "MBDA",
     "programme": "Software Engineering - Summer Placement 2027",
     "opening_date": "14 Sep 26",
     "link": "https://app.the-trackr.com/company/mbda"
-  },
-  "Epic Games | Web Engineer Intern": {
-    "type": "Summer Internship",
-    "company": "Epic Games",
-    "programme": "Web Engineer Intern",
-    "opening_date": "14 Sep 26",
-    "link": "https://app.the-trackr.com/company/epic-games"
   },
   "RBC Capital Markets | 2027 Summer Analyst - Quantitative Technology Services": {
     "type": "Summer Internship",
@@ -412,12 +356,26 @@
     "opening_date": "29 May 26",
     "link": "https://app.the-trackr.com/company/revolut"
   },
+  "Verisk | 2027 Summer Internship Program - Integration Analyst Intern": {
+    "type": "Summer Internship",
+    "company": "Verisk",
+    "programme": "2027 Summer Internship Program - Integration Analyst Intern",
+    "opening_date": "26 Nov 26",
+    "link": "https://app.the-trackr.com/company/verisk"
+  },
   "Runna | 2027 Summer Intern\n3": {
     "type": "Summer Internship",
     "company": "Runna",
     "programme": "2027 Summer Intern\n3",
     "opening_date": "24 Nov 26",
     "link": "https://app.the-trackr.com/company/runna"
+  },
+  "Visa | Summer Intern\n2": {
+    "type": "Summer Internship",
+    "company": "Visa",
+    "programme": "Summer Intern\n2",
+    "opening_date": "12 Nov 26",
+    "link": "https://app.the-trackr.com/company/visa"
   },
   "Salesforce | Engineering Intern": {
     "type": "Summer Internship",
@@ -439,6 +397,20 @@
     "programme": "Software Engineering Intern",
     "opening_date": "04 Nov 26",
     "link": "https://app.the-trackr.com/company/netcraft"
+  },
+  "Nutanix | Software Engineering Intern (Summer 2027)": {
+    "type": "Summer Internship",
+    "company": "Nutanix",
+    "programme": "Software Engineering Intern (Summer 2027)",
+    "opening_date": "04 Nov 26",
+    "link": "https://app.the-trackr.com/company/nutanix"
+  },
+  "Roku | Summer 2027 - AI Engineering Internship Program\n2": {
+    "type": "Summer Internship",
+    "company": "Roku",
+    "programme": "Summer 2027 - AI Engineering Internship Program\n2",
+    "opening_date": "04 Nov 26",
+    "link": "https://app.the-trackr.com/company/roku"
   },
   "Allegro MicroSystems | 3 Months Summer Placement - Internship": {
     "type": "Summer Internship",
@@ -474,6 +446,13 @@
     "programme": "Summer Internship (Data & Tech)",
     "opening_date": "26 Oct 26",
     "link": "https://app.the-trackr.com/company/royal-london"
+  },
+  "SAS | Software Developer - 2027 Summer Internship": {
+    "type": "Summer Internship",
+    "company": "SAS",
+    "programme": "Software Developer - 2027 Summer Internship",
+    "opening_date": "24 Oct 26",
+    "link": "https://app.the-trackr.com/company/sas"
   },
   "TD Securities | 2027 Summer Internship - Technology": {
     "type": "Summer Internship",
@@ -537,6 +516,13 @@
     "programme": "2027 Summer Internship - Software & AI Systems",
     "opening_date": "15 Oct 26",
     "link": "https://app.the-trackr.com/company/pa-consulting"
+  },
+  "Expedia | Software Development Engineering Intern 2027": {
+    "type": "Summer Internship",
+    "company": "Expedia",
+    "programme": "Software Development Engineering Intern 2027",
+    "opening_date": "15 Oct 26",
+    "link": "https://app.the-trackr.com/company/expedia"
   },
   "Riverlane | Software Engineering Internship 2027": {
     "type": "Summer Internship",
@@ -678,6 +664,13 @@
     "opening_date": "17 Sep 26",
     "link": "https://app.the-trackr.com/company/man-group"
   },
+  "Scale AI | Software Engineering Intern (Summer 2027)": {
+    "type": "Summer Internship",
+    "company": "Scale AI",
+    "programme": "Software Engineering Intern (Summer 2027)",
+    "opening_date": "15 Sep 26",
+    "link": "https://app.the-trackr.com/company/scale-ai"
+  },
   "Baillie Gifford | Summer Internship 2027\n2": {
     "type": "Summer Internship",
     "company": "Baillie Gifford",
@@ -698,6 +691,13 @@
     "programme": "Internship Programme - 2027\n3",
     "opening_date": "14 Sep 26",
     "link": "https://app.the-trackr.com/company/american-express"
+  },
+  "Epic Games | Web Engineer Intern": {
+    "type": "Summer Internship",
+    "company": "Epic Games",
+    "programme": "Web Engineer Intern",
+    "opening_date": "14 Sep 26",
+    "link": "https://app.the-trackr.com/company/epic-games"
   },
   "Barclays | Technology Summer Internship Programme 2027": {
     "type": "Summer Internship",
@@ -832,13 +832,6 @@
     "opening_date": "23 Nov 26",
     "link": "https://app.the-trackr.com/company/severn-trent"
   },
-  "IBM | Data Insights, Analytics & Technology Intern": {
-    "type": "Summer Internship",
-    "company": "IBM",
-    "programme": "Data Insights, Analytics & Technology Intern",
-    "opening_date": "09 Nov 26",
-    "link": "https://app.the-trackr.com/company/ibm"
-  },
   "EY | Summer Internship 2027\n4": {
     "type": "Summer Internship",
     "company": "EY",
@@ -873,6 +866,13 @@
     "programme": "Data Analytics Summer Internship",
     "opening_date": "16 Nov 26",
     "link": "https://app.the-trackr.com/company/cme-group"
+  },
+  "IBM | Data Insights, Analytics & Technology Intern": {
+    "type": "Summer Internship",
+    "company": "IBM",
+    "programme": "Data Insights, Analytics & Technology Intern",
+    "opening_date": "09 Nov 26",
+    "link": "https://app.the-trackr.com/company/ibm"
   },
   "Accenture | AI & Data 12 Week Summer Internship 2027": {
     "type": "Summer Internship",

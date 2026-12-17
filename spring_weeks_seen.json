@@ -76,13 +76,6 @@
     "opening_date": "01 Oct 26",
     "link": "https://app.the-trackr.com/company/susquehanna-international-group"
   },
-  "Bending Spoons | Spring Week 2027": {
-    "type": "Spring Week",
-    "company": "Bending Spoons",
-    "programme": "Spring Week 2027",
-    "opening_date": "25 Aug 26",
-    "link": "https://app.the-trackr.com/company/bending-spoons"
-  },
   "Bank of America | 2027 Spring Insight\n2": {
     "type": "Spring Week",
     "company": "Bank of America",
@@ -124,6 +117,13 @@
     "programme": "2027 Software Engineer Immersion Program - Summer Internship",
     "opening_date": "09 Sep 26",
     "link": "https://app.the-trackr.com/company/j-p-morgan"
+  },
+  "Bending Spoons | Spring Week 2027": {
+    "type": "Spring Week",
+    "company": "Bending Spoons",
+    "programme": "Spring Week 2027",
+    "opening_date": "25 Aug 26",
+    "link": "https://app.the-trackr.com/company/bending-spoons"
   },
   "Jane Street | FOCUS / FTTP": {
     "type": "Spring Week",
